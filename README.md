@@ -50,8 +50,22 @@ node dumble [args]
         --verbose    Verbose output
 </pre>
 
+## Student view example in running exam
+
+<img width="1440" height="852" alt="Demonstration" src="https://github.com/user-attachments/assets/79a63bd0-d036-45b3-9077-f18667d10125" />
+
+## Teacher view example while monitoring (note that the messages on this example do not give out a notification)
+
+<img width="1440" height="804" alt="Demonstration2" src="https://github.com/user-attachments/assets/72feeedc-6dc6-44fa-b2ef-df5ac3df0099" />
+
 
 ## Bug fixes for annoying bugs (if you do not know what you are doing just paste these)
+
+**Most common bug fix (just use verbose mode)**
+
+- Launch the tool with --verbose in the end.
+
+<pre>node dumble --verbose</pre>
 
 **Node version not up to date**
 <pre>winget install --id Schniz.fnm --exact --scope user --accept-source-agreements --accept-package-agreements</pre>
@@ -71,14 +85,6 @@ node -v</pre>
 <pre>npm install</pre>
 
 <img width="1498" height="777" alt="image" src="https://github.com/user-attachments/assets/ab5804e5-7a40-4241-90fe-954faa704460" />
-
-## Student view example in running exam
-
-<img width="1440" height="852" alt="Demonstration" src="https://github.com/user-attachments/assets/79a63bd0-d036-45b3-9077-f18667d10125" />
-
-## Teacher view example while monitoring (note that the messages on this example do not give out a notification)
-
-<img width="1440" height="804" alt="Demonstration2" src="https://github.com/user-attachments/assets/72feeedc-6dc6-44fa-b2ef-df5ac3df0099" />
 
 
 ## Disclaimer
