@@ -53,6 +53,21 @@ node dumble [args]
 
 <img width="1498" height="777" alt="image" src="https://github.com/user-attachments/assets/ab5804e5-7a40-4241-90fe-954faa704460" />
 
+## Bug fixes for annoying bugs
+
+**Node version not up to date**
+<pre>winget install --id Schniz.fnm --exact --scope user --accept-source-agreements --accept-package-agreements</pre>
+
+- Close cmd, open again and and run this:
+
+<pre>FOR /f "tokens=*" %z IN ('fnm env --shell cmd') DO CALL %z
+fnm install 24
+fnm default 24
+fnm use 24
+node -v</pre>
+
+**Just install the project**
+<pre>npm install</pre>
 
 
 ## Disclaimer
