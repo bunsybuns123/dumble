@@ -8,19 +8,18 @@ Dumble is a Puppeteer-based script that runs in a Node.js environment through CM
 - Screen freeze (teacher not notified for leaving the exam website or fullscreen)
 - Simulated input for faking exam presence
 - Built-in ChatGPT button on the bottom right corner (🟢)
-- Works on most exam sites without an safe exam browser environment app.
+- Works on most exam sites without an safe exam browser environment app
+- **Big** note: this tool doesn't protect from live screen viewing. If you are sharing your screen via Chrome, the teacher can still see the screen and its history.
 
 ## Supported Devices
-Desktop PCs or Laptops running **Windows 10 or newer** are supported. Note: this tool might not work accordingly on all devices.
+Desktop PCs or Laptops running **Windows 10 or newer** are supported. Note: this tool might not work accordingly on all devices and is also dependent on your organization's policies in executing commands via cmd.
 Fixes: 
 - Use --verbose mode
-- Update node.js and git
+- Take a look at the actual bug fixes section.
 
 ## Requirements
 
-- [Node.js (v16 or later recommended)](https://nodejs.org/en/download)
-
-- Administrator privileges for the machine you prefer installing this tool to
+- [Node.js (v16 or later recommended)](https://nodejs.org/en/download) (Use school provided node.js if you can. Follow the tutorial "Node version not up to date" in the bug fixes section to setup without admin privileges.)
 
 
 ## Installation (cmd)
@@ -51,9 +50,8 @@ node dumble [args]
         --verbose    Verbose output
 </pre>
 
-<img width="1498" height="777" alt="image" src="https://github.com/user-attachments/assets/ab5804e5-7a40-4241-90fe-954faa704460" />
 
-## Bug fixes for annoying bugs
+## Bug fixes for annoying bugs (if you do not know what you are doing just paste these)
 
 **Node version not up to date**
 <pre>winget install --id Schniz.fnm --exact --scope user --accept-source-agreements --accept-package-agreements</pre>
@@ -66,8 +64,21 @@ fnm default 24
 fnm use 24
 node -v</pre>
 
+**puppeteer browser not installed correctly**
+<pre>npx puppeteer browsers install chrome</pre>
+
 **Just install the project**
 <pre>npm install</pre>
+
+<img width="1498" height="777" alt="image" src="https://github.com/user-attachments/assets/ab5804e5-7a40-4241-90fe-954faa704460" />
+
+## Student view example in running exam
+
+<img width="1440" height="852" alt="Demonstration" src="https://github.com/user-attachments/assets/79a63bd0-d036-45b3-9077-f18667d10125" />
+
+## Teacher view example while monitoring (note that the messages on this example do not give out a notification)
+
+<img width="1440" height="804" alt="Demonstration2" src="https://github.com/user-attachments/assets/72feeedc-6dc6-44fa-b2ef-df5ac3df0099" />
 
 
 ## Disclaimer
