@@ -30,7 +30,7 @@ Fixes:
 
 **OR**
 
-Download the repository to your preferred path and open a terminal there. (if you are on a school/organization computer without admin)
+Download the release to your preferred path and open a terminal there. (if you are on a school/organization computer without admin)
 
 
 **2. Install the required packages:**
