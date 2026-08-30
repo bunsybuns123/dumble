@@ -14,8 +14,6 @@ Fixes:
 
 - [Node.js (v16 or later recommended)](https://nodejs.org/en/download)
 
-- [Git](https://git-scm.com/downloads)
-
 - Administrator privileges for the machine you prefer installing this tool to
 
 
