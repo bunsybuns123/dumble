@@ -30,7 +30,7 @@ Fixes:
 
 **OR**
 
-Download the repository to your preferred path and open a terminal there.
+Download the repository to your preferred path and open a terminal there. (if you are on a school/organization computer without admin)
 
 
 **2. Install the required packages:**
@@ -43,12 +43,19 @@ Fix vulnerabilities when prompted:
 ## Usage
 
 **<pre>Usage:**
-node dumble [args]
+node dumble
+
+**Note:** remember to put the start of the URL too: 
+<pre>https://www.-></pre>
 
 
 **Arguments:**
         --verbose    Verbose output
 </pre>
+
+## UI preview
+
+<img width="1498" height="777" alt="image" src="https://github.com/user-attachments/assets/ab5804e5-7a40-4241-90fe-954faa704460" />
 
 ## Student view example in running exam
 
@@ -67,6 +74,10 @@ node dumble [args]
 
 <pre>node dumble --verbose</pre>
 
+**Fix vulnerabilities in puppeteer**
+
+<pre>npm audit fix --force</pre>
+
 **Node version not up to date**
 <pre>winget install --id Schniz.fnm --exact --scope user --accept-source-agreements --accept-package-agreements</pre>
 
@@ -83,8 +94,6 @@ node -v</pre>
 
 **Just install the project**
 <pre>npm install</pre>
-
-<img width="1498" height="777" alt="image" src="https://github.com/user-attachments/assets/ab5804e5-7a40-4241-90fe-954faa704460" />
 
 
 ## Disclaimer
