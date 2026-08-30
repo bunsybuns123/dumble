@@ -1,14 +1,20 @@
 # Dumble (v2.5)
 
 ## Introduction
-Dumble is a Puppeteer-based script that runs in a Node.js environment through CMD for only for testing purposes and your privately owned exam suite's security testing.
+Dumble is a Puppeteer-based script that runs in a Node.js environment through CMD for only for exam suite security testing.
+
+## Features
+
+- Screen freeze (teacher not notified for leaving the exam website or fullscreen)
+- Simulated input for faking exam presence
+- Built-in ChatGPT button on the bottom right corner (🟢)
+- Works on most exam sites without an safe exam browser environment app.
 
 ## Supported Devices
 Desktop PCs or Laptops running **Windows 10 or newer** are supported. Note: this tool might not work accordingly on all devices.
 Fixes: 
 - Use --verbose mode
 - Update node.js and git
-- Fix vulnerabilities in puppeteer via node.js 
 
 ## Requirements
 
@@ -23,13 +29,17 @@ Fixes:
 
 <pre>git clone https://github.com/bunsybuns123/dumble.git</pre>
 
+**OR**
 
-<pre>cd dumble</pre>
+Download the repository to your preferred path and open a terminal there.
+
 
 **2. Install the required packages:**
 
 <pre>npm install puppeteer puppeteer-extra puppeteer-extra-plugin-stealth</pre>
 
+Fix vulnerabilities when prompted:
+<pre>npm audit fix --force</pre>
 
 ## Usage
 
@@ -47,7 +57,7 @@ node dumble [args]
 
 ## Disclaimer
 
-This tool is for **educational and testing purposes only.**
+I completely aknowledge that this tool is vibecoded so do not come at me saying I'm a skiddo. This tool was made for utility, not to praise that I am a prestigious coder. This tool is for **educational and testing purposes only.** I am not responsible for any consequences that may occur to using this tool.
 
 
 
