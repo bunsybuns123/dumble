@@ -98,7 +98,7 @@ node -v</pre>
 
 ## Disclaimer
 
-I completely aknowledge that this tool is vibecoded so do not come at me saying I'm a skiddo. This tool was made for utility, not to praise that I am a prestigious coder. This tool is for **educational and testing purposes only.** I am not responsible for any consequences that may occur to using this tool.
+I completely aknowledge that this tool is vibecoded so do not come at me saying I'm a skiddo. This tool was made for utility, not to praise that I am a prestigious coder. This tool is for **educational and testing purposes only.** I am not responsible for any consequences that may occur from using this tool.
 
 
 
