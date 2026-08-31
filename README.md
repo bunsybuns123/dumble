@@ -1,7 +1,7 @@
 # Dumble (v2.5)
 
 ## Introduction
-Dumble is a Puppeteer-based script that runs in a Node.js environment through CMD for only for exam suite security testing.
+Dumble is a Puppeteer-based script that runs in a Node.js environment through CMD only for exam suite security testing.
 
 ## Features
 
