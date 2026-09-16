@@ -1,5 +1,9 @@
 # Dumble (v2.5)
 
+## Important message
+
+This tool is outdated and has a lot of errors. ❌ Use [dumble-ui](https://www.github.com/bunsybuns123/dumble-ui) instead. It's way simpler, efficient and mostly error-free.
+
 ## Introduction
 Dumble is a Puppeteer-based script that runs in a Node.js environment through CMD only for exam suite security testing.
 
