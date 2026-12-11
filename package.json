@@ -1,13 +1,13 @@
 {
   "name": "dumble",
   "version": "2.5.0",
-  "description": "Advanced Puppeteer-based exam cheat simulation tool",
+  "description": "advance suite test tool",
   "main": "dumble.js",
   "scripts": {
     "start": "node dumble.js",
     "test": "echo \"No test specified\" && exit 0"
   },
-  "keywords": ["puppeteer", "automation", "exam", "cheat-simulation", "stealth"],
+  "keywords": ["puppeteer"],
   "author": "bunsybuns123",
   "license": "MIT",
   "dependencies": {
