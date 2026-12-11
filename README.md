@@ -5,15 +5,7 @@
 This tool is outdated and has a lot of errors. ❌ Use [dumble-ui](https://www.github.com/bunsybuns123/dumble-ui) instead. It's way simpler, efficient and mostly error-free.
 
 ## Introduction
-Dumble is a Puppeteer-based script that runs in a Node.js environment through CMD only for exam suite security testing.
-
-## Features
-
-- Screen freeze (teacher not notified for leaving the exam website or fullscreen)
-- Simulated input for faking exam presence
-- Built-in ChatGPT button on the bottom right corner (🟢)
-- Works on most exam sites without an safe exam browser environment app
-- **Big** note: this tool doesn't protect from live screen viewing. If you are sharing your screen via Chrome, the teacher can still see the screen and its history.
+Dumble is a Puppeteer-based script that runs in a Node.js environment through CMD only for suite testing.
 
 ## Supported Devices
 Desktop PCs or Laptops running **Windows 10 or newer** are supported. Note: this tool might not work accordingly on all devices and is also dependent on your organization's policies in executing commands via cmd.
