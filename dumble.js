@@ -53,10 +53,9 @@ console.log(`
  |_____/ \\__,_|_| |_| |_|_.__/|_|\\___|   \\_/|____(_)____/ 
                                                           
 Sometimes life gives you lemons
-Note: Please wait for tool to inject when website loads up.
 `);
 
-rl.question('Enter the exam website URL: ', async (url) => {
+rl.question('Enter URL for privacy: ', async (url) => {
     rl.close();
 
     startSpinner('launching browser');
@@ -80,7 +79,7 @@ rl.question('Enter the exam website URL: ', async (url) => {
         else log('Console:', text);
     });
 
-    startSpinner('bypassing');
+    startSpinner('loading');
     await page.evaluateOnNewDocument(() => {
         Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
         Object.defineProperty(navigator, 'languages', { get: () => ['en-US', 'en'] });
@@ -161,9 +160,9 @@ rl.question('Enter the exam website URL: ', async (url) => {
             }
         });
 
-        console.log('🟢 Bypass completed successfully');
+        console.log('🟢 loading completed successfully');
     });
-    stopSpinner('Injection successful');
+    stopSpinner('loading successful');
 
     async function injectChatGPT() {
         await page.waitForSelector('body', { timeout: 10000 });
@@ -242,7 +241,7 @@ rl.question('Enter the exam website URL: ', async (url) => {
         stopSpinner('Page loaded');
 
         await injectChatGPT();
-        await simulateProgress('✅ Simulating mouse', 1000);
+        await simulateProgress('✅ loading mouse', 1000);
 
         const viewport = page.viewport() || { width: 800, height: 600 };
         const randomInt = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
@@ -255,7 +254,7 @@ rl.question('Enter the exam website URL: ', async (url) => {
 
         const input = await page.$('input[type="text"], input:not([type]), textarea');
         if (input) {
-            log('Found input. Simulating keystrokes...');
+            log('Found input. loading keystrokes...');
             await input.focus();
             await page.keyboard.type('Simulated input', { delay: 100 + Math.random() * 100 });
         } else {
@@ -264,7 +263,7 @@ rl.question('Enter the exam website URL: ', async (url) => {
 
         console.log('Dumble v2.5 | running , Ctrl + C to quit');
     } catch (err) {
-        console.error('Dumble v2.5 | error during injection:', err);
+        console.error('Dumble v2.5 | error during loading:', err);
     }
 });
 
